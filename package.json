@@ -1,0 +1,11 @@
+{
+  "name": "orca-drawio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Plugin do Orca Orchestrator para visualizar arquivos .drawio",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "update-viewer": "node scripts/update-viewer.mjs"
+  }
+}

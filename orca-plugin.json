@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 1,
+  "id": "drawio-viewer",
+  "publisher": "gcen",
+  "name": "Drawio Viewer",
+  "version": "0.1.0",
+  "description": "Renderiza arquivos .drawio como HTML autocontido, visualizável com o preview nativo do Orca (Open in Orca Browser).",
+  "engines": { "orca": ">=1.4.0" },
+  "pluginApi": 1,
+  "main": "main.mjs",
+  "contributes": {
+    "commands": [
+      { "id": "render-previews", "title": "Drawio: Render previews" },
+      { "id": "clean-previews", "title": "Drawio: Remove generated previews" }
+    ],
+    "events": [{ "on": "worktree.created" }, { "on": "worktree.removed" }]
+  },
+  "capabilities": [
+    { "kind": "workspace:read" },
+    { "kind": "notifications:show" },
+    { "kind": "storage" },
+    { "kind": "events:subscribe" },
+    { "kind": "settings:own" }
+  ]
+}
